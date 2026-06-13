@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Profile Studio"
+  short_description: "Design and generate polished GitHub profile READMEs."
+  default_prompt: "Use $github-profile-studio to redesign this GitHub profile README, fetch all public repositories with gh, and build a polished tech-style project portfolio."
